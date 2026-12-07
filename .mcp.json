@@ -2,7 +2,7 @@
   "mcpServers": {
     "cleanapp": {
       "type": "http",
-      "url": "https://live.cleanapp.io/openai/mcp"
+      "url": "https://live.cleanapp.io/openai/mcp/claude"
     }
   }
 }
