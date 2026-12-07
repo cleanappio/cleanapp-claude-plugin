@@ -1,13 +1,13 @@
 # CleanApp Issue Reporter
 
-CleanApp helps you report a problem you observed, such as an app error, an accessibility barrier, or a pothole. Claude shows the draft before you approve submission. Reports submitted from Claude are always private and send no notices. CleanApp returns a private receipt you can use to check the decision and next action. You can also search existing public reports.
+CleanApp helps you report a problem you observed, such as an app error, an accessibility barrier, or a pothole. Claude shows the draft before you approve submission. Reports submitted through this connector stay private and send no notices. CleanApp returns a private receipt you can use to check the decision and next action. You can also search existing public reports.
 
 The plugin has two parts:
 
 - `.mcp.json` connects to CleanApp's private reporting endpoint at `https://live.cleanapp.io/openai/mcp/claude` over Streamable HTTP.
 - `skills/report` describes how to prepare a draft, submit it after approval, and track the receipt.
 
-No account or API key is needed. See the [CleanApp documentation](https://www.cleanapp.io/agents) and [privacy policy](https://live.cleanapp.io/openai/privacy). Contact support at [info@cleanapp.io](mailto:info@cleanapp.io).
+No account or API key is needed. See the [privacy policy](https://live.cleanapp.io/openai/privacy) or contact support at [info@cleanapp.io](mailto:info@cleanapp.io).
 
 ## Install
 

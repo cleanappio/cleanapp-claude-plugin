@@ -8,11 +8,11 @@
     "email": "info@cleanapp.io",
     "url": "https://www.cleanapp.io"
   },
-  "homepage": "https://www.cleanapp.io/agents",
+  "homepage": "https://www.cleanapp.io",
   "repository": "https://github.com/cleanappio/cleanapp-claude-plugin",
   "license": "GPL-3.0-only",
   "icon": "./.claude-plugin/icon.png",
-  "documentationUrl": "https://www.cleanapp.io/agents",
-  "supportUrl": "https://www.cleanapp.io/agents",
+  "documentationUrl": "https://github.com/cleanappio/cleanapp-claude-plugin#readme",
+  "supportUrl": "https://live.cleanapp.io/openai/support",
   "privacyPolicyUrl": "https://live.cleanapp.io/openai/privacy"
 }
