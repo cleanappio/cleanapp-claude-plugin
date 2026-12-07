@@ -1,16 +1,18 @@
 {
   "name": "cleanapp",
   "displayName": "CleanApp",
-  "version": "1.0.1",
-  "description": "Preview and submit a physical or digital problem report to CleanApp after approval, search public reports, and check the status of a report using its private receipt.",
+  "version": "1.0.2",
+  "description": "Preview and submit a private problem report to CleanApp after approval, check its private receipt, and search existing public reports. No sign-in needed.",
   "author": {
     "name": "CleanApp",
     "email": "info@cleanapp.io",
     "url": "https://www.cleanapp.io"
   },
-  "homepage": "https://www.cleanapp.io/agents",
+  "homepage": "https://www.cleanapp.io",
   "repository": "https://github.com/cleanappio/cleanapp-claude-plugin",
   "license": "GPL-3.0-only",
   "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://github.com/cleanappio/cleanapp-claude-plugin#readme",
+  "supportUrl": "https://live.cleanapp.io/openai/support",
   "privacyPolicyUrl": "https://live.cleanapp.io/openai/privacy"
 }
