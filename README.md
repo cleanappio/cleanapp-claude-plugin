@@ -1,4 +1,4 @@
-# CleanApp Issue Reporter
+# CleanApp
 
 CleanApp helps you report a problem you observed, such as an app error, an accessibility barrier, or a pothole. Claude shows the draft before you approve submission. Reports submitted through this connector stay private and send no notices. CleanApp returns a private receipt you can use to check the decision and next action. You can also search existing public reports.
 
@@ -13,7 +13,7 @@ No account or API key is needed. See the [privacy policy](https://live.cleanapp.
 
 ### Claude Code
 
-After installing the directory plugin, run `/cleanapp-issue-reporter:report` to start a report about an observation you can describe.
+After installing the directory plugin, run `/cleanapp:report` to start a report about an observation you can describe.
 
 To add the connector directly:
 

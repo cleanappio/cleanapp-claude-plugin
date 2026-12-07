@@ -1,10 +1,10 @@
 {
-  "name": "cleanapp-issue-reporter",
-  "displayName": "CleanApp Issue Reporter",
+  "name": "cleanapp",
+  "displayName": "CleanApp",
   "version": "1.0.2",
   "description": "Preview and submit a private problem report to CleanApp after approval, check its private receipt, and search existing public reports. No sign-in needed.",
   "author": {
-    "name": "CleanApp (cleanapp.io)",
+    "name": "CleanApp",
     "email": "info@cleanapp.io",
     "url": "https://www.cleanapp.io"
   },
